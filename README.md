@@ -11,6 +11,6 @@ A desktop calculator application built with Python and Tkinter featuring basic a
 1. Clone this repository:
    `git clone https://github.com/mahmudislam660-netizen/Simple-Calculator.git`
 2. Navigate to the folder:
-   `cd python-calculator`
+   `cd Simple-Calculator`
 3. Run the app:
    `python calculator.py`
